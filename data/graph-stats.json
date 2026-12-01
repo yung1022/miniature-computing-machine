@@ -380341,5 +380341,46 @@
         "growth": 474970805
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-01T14:30:40.308Z",
+    "subscriberShare": 1.792688634543489,
+    "growthShare": 3.559055587312339,
+    "totalSubscribers": 75669979175,
+    "totalGrowth": 637129996,
+    "fullSubscriberTotal": 4221033018055,
+    "fullGrowthTotal": 17901659032,
+    "channelSubscribers": [
+      {
+        "channelId": "UCjrii0S-8k6sfc_ds3V-mRg",
+        "channelName": "Exit Music (For A Film)",
+        "value": 60881365276
+      },
+      {
+        "channelId": "UCXYnf-nl_sStB8nMbwWNNYg",
+        "channelName": "Osman Shum REMOVED TWICE??",
+        "value": 14788613899
+      }
+    ],
+    "channelGrowth": [
+      {
+        "channelId": "UCjrii0S-8k6sfc_ds3V-mRg",
+        "channelName": "Exit Music (For A Film)",
+        "value": 507752054
+      },
+      {
+        "channelId": "UCXYnf-nl_sStB8nMbwWNNYg",
+        "channelName": "Osman Shum REMOVED TWICE??",
+        "value": 129377942
+      }
+    ],
+    "excludedChannels": [
+      {
+        "channelId": "UC5Xo4FOzXrNCbzjO20vEQIQ",
+        "channelName": "🐉 FullDragonForce 🧧",
+        "subscribers": 63945822913,
+        "growth": 474970805
+      }
+    ]
   }
 ]
